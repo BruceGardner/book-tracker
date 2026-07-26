@@ -1,0 +1,45 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 24px;
+  color: #222;
+}
+
+input, select, button, textarea {
+  font-size: 16px;
+  padding: 8px;
+  margin: 4px 0;
+}
+
+button {
+  cursor: pointer;
+}
+
+.error {
+  color: #b00020;
+}
+
+.book-card {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 12px;
+  margin: 8px 0;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+nav {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
